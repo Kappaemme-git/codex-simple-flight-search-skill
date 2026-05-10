@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simple Flight Search"
+  short_description: "Find cheap flights and practical booking advice"
+  default_prompt: "Use $simple-flight-search to search for cheap flights, compare the best options, and give practical booking advice."
